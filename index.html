@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أيمن آل قاضي | Ayman Al Qadi — Web Developer</title>
+<meta name="description" content="Ayman Al Qadi — final-year Web Development student in Yanbu, interested in cybersecurity. | أيمن آل قاضي — طالب برمجة وتطوير ويب مهتم بالأمن السيبراني.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Readex+Pro:wght@200;300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;
+  var l=localStorage.getItem('lang');if(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';}}catch(e){}
+</script>
+</head>
+<body>
+<a class="skip" href="#works" data-i18n="skip">تخطَّ إلى المحتوى</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Ayman Al Qadi"><span class="mark">AQ</span><span data-i18n="brand">أيمن آل قاضي</span></a>
+    <nav id="nav" aria-label="main">
+      <a href="#works" data-i18n="nav_works">الأعمال</a>
+      <a href="#awards" data-i18n="nav_awards">الجوائز</a>
+      <a href="#academic" data-i18n="nav_academic">مشاريع أكاديمية</a>
+      <a href="#experience" data-i18n="nav_exp">الخبرات</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل</a>
+    </nav>
+    <div class="tools">
+      <button id="theme" class="btn ghost" aria-label="theme" data-i18n-aria="theme_aria"><span class="ic-sun">☀</span><span class="ic-moon">☾</span></button>
+      <button id="lang" class="btn ghost" data-i18n="lang_btn">English</button>
+      <button id="burger" class="btn ghost burger" aria-label="menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="kicker" data-i18n="hero_kicker">طالب برمجة وتطوير ويب، ينبع</p>
+    <h1><span data-i18n="hero_name">أيمن آل قاضي</span></h1>
+    <p class="role">Web Developer</p>
+    <p class="lead" data-i18n="hero_lead">طالب في السنة الأخيرة، أبني مواقع الويب وأحاول أجد حلًا لكل مشكلة أمنية أقابلها. الأمان جزء من حياتنا اليومية، ولهذا أهتم بالأمن السيبراني.</p>
+    <div class="cta">
+      <a class="btn solid" href="#works" data-i18n="cta_works">استعرض الأعمال</a>
+      <a class="btn line" href="#contact" data-i18n="cta_contact">تواصل معي</a>
+    </div>
+    <dl class="facts">
+      <div><dt data-i18n="f_gpa">المعدل التراكمي</dt><dd>4.30 <small>/ 5</small></dd></div>
+      <div><dt data-i18n="f_vol">مواسم تطوع في مشروع الأضاحي</dt><dd>3</dd></div>
+      <div><dt data-i18n="f_grad">التخرج المتوقع</dt><dd>2027</dd></div>
+    </dl>
+  </div>
+
+  <figure class="orbit" aria-hidden="true">
+    <svg viewBox="0 0 520 520" role="img">
+      <defs>
+        <clipPath id="face"><circle cx="260" cy="260" r="132"/></clipPath>
+      </defs>
+      <g class="rings" fill="none" stroke="currentColor">
+        <circle cx="260" cy="260" r="148" opacity=".55"/>
+        <circle cx="260" cy="260" r="205" opacity=".3"/>
+        <ellipse id="path" cx="260" cy="260" rx="236" ry="120" transform="rotate(-24 260 260)" opacity=".55"/>
+      </g>
+      <image href="assets/ayman.jpg" x="118" y="108" width="284" height="355" preserveAspectRatio="xMidYMin slice" clip-path="url(#face)" class="portrait"/>
+      <g class="nodes" fill="currentColor" font-size="13" font-family="Readex Pro, sans-serif">
+        <circle cx="260" cy="55" r="5"/><text x="260" y="38" text-anchor="middle">XSS</text>
+        <circle cx="458" cy="190" r="5"/><text x="458" y="176" text-anchor="middle">SQLi</text>
+        <circle cx="440" cy="420" r="5"/><text x="440" y="446" text-anchor="middle">Auth</text>
+        <circle cx="80" cy="420" r="5"/><text x="80" y="446" text-anchor="middle">PHP</text>
+        <circle cx="62" cy="190" r="5"/><text x="62" y="176" text-anchor="middle">MySQL</text>
+      </g>
+      <g class="lines" stroke="currentColor" opacity=".35" fill="none">
+        <path d="M260 60V128"/><path d="M453 190H392"/><path d="M436 416L376 360"/><path d="M84 416l60-56"/><path d="M67 190h61"/>
+      </g>
+      <g transform="rotate(-24 260 260)"><rect width="12" height="12" x="-6" y="-6" class="probe">
+        <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" path="M496 260A236 120 0 1 1 24 260A236 120 0 1 1 496 260Z"/>
+      </rect></g>
+    </svg>
+  </figure>
+</section>
+
+<section class="strip">
+  <div class="wrap strip-grid">
+    <div>
+      <h2 class="mini" data-i18n="sk_code">لغات البرمجة</h2>
+      <p class="chips"><span>HTML5</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Java</span></p>
+    </div>
+    <div>
+      <h2 class="mini" data-i18n="sk_tools">الأدوات</h2>
+      <p class="chips"><span>MySQL</span><span>phpMyAdmin</span><span>VS Code</span><span>GitHub</span></p>
+    </div>
+    <div>
+      <h2 class="mini" data-i18n="sk_other">مهارات أخرى</h2>
+      <p class="chips"><span data-i18n="sk_photo">التصوير</span><span data-i18n="sk_ps">فوتوشوب</span></p>
+    </div>
+    <div>
+      <h2 class="mini" data-i18n="sk_lang">اللغات</h2>
+      <p class="chips"><span data-i18n="sk_ar">العربية (الأم)</span><span data-i18n="sk_en">الإنجليزية (جيد جدًا)</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="sec wrap">
+  <div class="sec-head"><h2 data-i18n="works_h">الأعمال</h2><p data-i18n="works_p">مشاريع بنيتها بنفسي، من الفكرة إلى الكود.</p></div>
+
+  <article class="feature">
+    <div class="shots">
+      <img id="shot" src="assets/thakira-1.jpg" alt="Thakira screenshot" width="810" height="1012">
+      <div class="thumbs" role="tablist">
+        <button class="on" data-src="assets/thakira-1.jpg" aria-label="1"><img src="assets/thakira-1.jpg" alt=""></button>
+        <button data-src="assets/thakira-2.jpg" aria-label="2"><img src="assets/thakira-2.jpg" alt=""></button>
+        <button data-src="assets/thakira-3.jpg" aria-label="3"><img src="assets/thakira-3.jpg" alt=""></button>
+      </div>
+    </div>
+    <div class="feature-body">
+      <h3>ذاكرة <span class="en">Thakira</span></h3>
+      <p data-i18n="th_p1">موقع عائلي خاص يحفظ ذكريات العائلة بدل ما تتشتت في برامج التواصل الاجتماعي، ويسهّل إضافة الأفراد بشكل سلس.</p>
+      <ul class="ticks">
+        <li data-i18n="th_l1">ملف لكل فرد، وشجرة عائلة تفاعلية تكبّرها وتصغّرها</li>
+        <li data-i18n="th_l2">قصص وتسجيلات صوتية تنحفظ للأجيال القادمة</li>
+        <li data-i18n="th_l3">دعوات برمز خاص: كل فرد ينشئ حسابه بنفسه، والمساحة مغلقة على العائلة</li>
+        <li data-i18n="th_l4">واجهة عربية وإنجليزية، ومظهر فاتح وداكن، ويعمل كتطبيق (PWA)</li>
+      </ul>
+      <p class="chips"><span>HTML5</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>PWA</span></p>
+      <div class="cta"><a class="btn solid" href="https://github.com/zack0ksa/thakira" target="_blank" rel="noopener" data-i18n="th_code">الكود على GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="row-card">
+    <div>
+      <h3 data-i18n="cc_h">صناعة المحتوى والتصوير</h3>
+      <p data-i18n="cc_p">أصوّر وأنشر المحتوى على تيك توك وسناب وإنستقرام. والخطوة القادمة محتوى عن السيارات: أقدّم رأيي في السيارة بصراحة للجمهور.</p>
+    </div>
+    <p class="links">
+      <a class="btn line" href="https://www.tiktok.com/@zkrx.1" target="_blank" rel="noopener">TikTok</a>
+      <a class="btn line" href="https://snapchat.com/t/OmdoeZc9" target="_blank" rel="noopener">Snapchat</a>
+      <a class="btn line" href="https://www.instagram.com/zkrx_1/" target="_blank" rel="noopener">Instagram</a>
+    </p>
+  </article>
+</section>
+
+<section id="awards" class="sec wrap">
+  <div class="sec-head"><h2 data-i18n="aw_h">الجوائز</h2><p data-i18n="aw_p">تقدير على الاجتهاد، داخل الكلية وخارجها.</p></div>
+  <ul class="grid4">
+    <li><h3 data-i18n="aw1_h">جائزة تقدير</h3><p data-i18n="aw1_p">من رئيس قسم الحاسب الآلي.</p></li>
+    <li><h3 data-i18n="aw2_h">مرتبة الشرف الثانية</h3><p data-i18n="aw2_p">متوقعة بمعدل تراكمي 4.30 من 5.</p></li>
+    <li><h3 data-i18n="aw3_h">شهادات تطوع</h3><p data-i18n="aw3_p">في مشروع الأضاحي وفي إفطار رمضان.</p></li>
+    <li><h3 data-i18n="aw4_h">شهادات مايكروسوفت</h3><p data-i18n="aw4_p">من برامج تدريبية أنهيتها.</p></li>
+  </ul>
+</section>
+
+<section id="academic" class="sec wrap">
+  <div class="sec-head"><h2 data-i18n="ac_h">مشاريع أكاديمية</h2><p data-i18n="ac_p">أعمال من مقررات التخصص.</p></div>
+  <div class="empty">
+    <p data-i18n="ac_empty">أضيف هنا مشاريع المقررات الدراسية قريبًا.</p>
+  </div>
+</section>
+
+<section id="experience" class="sec wrap">
+  <div class="sec-head"><h2 data-i18n="ex_h">الخبرات</h2><p data-i18n="ex_p">تطوع وتعليم.</p></div>
+  <ol class="timeline">
+    <li><time>2027</time><div><h3 data-i18n="e1_h">التخرج المتوقع</h3><p data-i18n="e1_p">الكلية التقنية التطبيقية بينبع، تقنية البرمجة وتطوير الويب.</p></div></li>
+    <li><time>2026</time><div><h3 data-i18n="e2_h">متطوع في مشروع الأضاحي</h3><p data-i18n="e2_p">الموسم الثالث لي في المشروع.</p></div></li>
+    <li><time>2024</time><div><h3 data-i18n="e3_h">متطوع في مشروع الأضاحي</h3><p data-i18n="e3_p">الموسم الثاني.</p></div></li>
+    <li><time>2023</time><div><h3 data-i18n="e4_h">متطوع في مشروع الأضاحي</h3><p data-i18n="e4_p">أول موسم تطوعت فيه.</p></div></li>
+    <li><time data-i18n="e5_t">كل رمضان</time><div><h3 data-i18n="e5_h">تطوع موسمي في إفطار رمضاني</h3><p data-i18n="e5_p">تنظيم وخدمة الصائمين.</p></div></li>
+  </ol>
+  <p class="goal" data-i18n="goal">طموحي الأول: الوصول إلى شهادة الدكتوراه.</p>
+</section>
+
+<section id="contact" class="sec wrap contact">
+  <div class="sec-head"><h2 data-i18n="ct_h">تواصل</h2><p data-i18n="ct_p">عندك فرصة تدريب أو فكرة مشروع؟ راسلني.</p></div>
+  <a class="mail" href="mailto:aymanqadi44@gmail.com">aymanqadi44@gmail.com</a>
+  <p class="links">
+    <a class="btn line" href="https://www.linkedin.com/search/results/people/?keywords=AYMAN%20QADI" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn line" href="https://github.com/zack0ksa" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn line" href="https://www.tiktok.com/@zkrx.1" target="_blank" rel="noopener">TikTok</a>
+    <a class="btn line" href="https://snapchat.com/t/OmdoeZc9" target="_blank" rel="noopener">Snapchat</a>
+    <a class="btn line" href="https://www.instagram.com/zkrx_1/" target="_blank" rel="noopener">Instagram</a>
+  </p>
+</section>
+</main>
+
+<footer class="foot wrap">
+  <span>© <span id="yr">2026</span> <span data-i18n="brand">أيمن آل قاضي</span></span>
+  <span data-i18n="foot">ينبع، المملكة العربية السعودية</span>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
