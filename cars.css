@@ -1,46 +1,39 @@
-/* الألوان هنا: غيّرها عشان تطابق بورتفوليوك */
-:root {
-    --bg: #0d1117;
-    --card: #161b22;
-    --text: #e6edf3;
-    --muted: #8b949e;
-    --accent: #58a6ff;
-    --border: #30363d;
-}
-* { box-sizing: border-box; }
-body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: "Tajawal", system-ui, sans-serif;
-    line-height: 1.7;
-}
-.cars-header { text-align: center; padding: 40px 20px 16px; }
-.cars-header h1 { margin: 8px 0; font-size: 2.2rem; }
-.cars-header p { margin: 0; color: var(--muted); }
-.back { color: var(--accent); text-decoration: none; }
+/* يعتمد على متغيرات style.css: --bg --bg2 --ink --mute --line --inv --on-inv */
+.cars-page { padding-block: 8.5rem 2rem; }
+.cars-title { font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: .4rem; }
+.cars-page .lead { margin-bottom: 2rem; }
 
-main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 60px; }
-
-.filters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 24px; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
 .chip {
-    padding: 6px 16px; border-radius: 999px; cursor: pointer;
-    background: transparent; color: var(--text);
-    border: 1px solid var(--border); font: inherit;
+    font: 400 .92rem var(--f-body);
+    padding: .3rem 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: none;
+    color: var(--ink);
+    cursor: pointer;
+    transition: border-color .2s, background .2s, color .2s;
 }
-.chip.active { background: var(--accent); border-color: var(--accent); color: #0d1117; font-weight: 700; }
+.chip:hover { border-color: var(--ink); }
+.chip.active { background: var(--inv); color: var(--on-inv); border-color: var(--inv); font-weight: 700; }
 
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
-.media { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.4rem; }
+.card { background: var(--bg2); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.media { position: relative; aspect-ratio: 16 / 9; background: var(--bg2); }
 .media img, .media iframe { width: 100%; height: 100%; border: 0; object-fit: cover; display: block; }
-.play { position: absolute; inset: 0; padding: 0; border: 0; background: none; cursor: pointer; display: block; }
+.card .media img { transition: filter .5s; filter: grayscale(1) contrast(1.05); }  /* نفس تأثير صورتك الشخصية */
+.card:hover .media img { filter: none; }
+.play { position: absolute; inset: 0; padding: 0; border: 0; background: none; cursor: pointer; display: block; text-decoration: none; }
 .play-icon {
-    position: absolute; inset: 0; margin: auto; width: 56px; height: 56px;
+    position: absolute; inset: 0; margin: auto; width: 54px; height: 54px;
     display: grid; place-items: center; border-radius: 50%;
-    background: rgba(0, 0, 0, .65); color: #fff; font-size: 1.4rem;
+    background: var(--inv); color: var(--on-inv); font-size: 1.2rem;
+    transition: transform .2s;
 }
-.body { padding: 12px 16px 16px; }
-.body h2 { margin: 0 0 4px; font-size: 1.05rem; }
-.body small { color: var(--muted); }
-.empty { text-align: center; color: var(--muted); }
+.play:hover .play-icon { transform: scale(1.08); }
+
+.body { padding: 1rem 1.2rem 1.3rem; border-top: 1px solid var(--line); }
+.body h2 { font: 700 1.1rem/1.6 var(--f-disp); margin-bottom: .15rem; }
+.body small { color: var(--mute); }
+.empty { border: 1px dashed var(--mute); border-radius: 18px; padding: 2.5rem; text-align: center; color: var(--mute); }
+.cars-page .foot { margin-top: 4rem; }
