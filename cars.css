@@ -1,0 +1,46 @@
+/* الألوان هنا: غيّرها عشان تطابق بورتفوليوك */
+:root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --border: #30363d;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Tajawal", system-ui, sans-serif;
+    line-height: 1.7;
+}
+.cars-header { text-align: center; padding: 40px 20px 16px; }
+.cars-header h1 { margin: 8px 0; font-size: 2.2rem; }
+.cars-header p { margin: 0; color: var(--muted); }
+.back { color: var(--accent); text-decoration: none; }
+
+main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 60px; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 24px; }
+.chip {
+    padding: 6px 16px; border-radius: 999px; cursor: pointer;
+    background: transparent; color: var(--text);
+    border: 1px solid var(--border); font: inherit;
+}
+.chip.active { background: var(--accent); border-color: var(--accent); color: #0d1117; font-weight: 700; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.media { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.media img, .media iframe { width: 100%; height: 100%; border: 0; object-fit: cover; display: block; }
+.play { position: absolute; inset: 0; padding: 0; border: 0; background: none; cursor: pointer; display: block; }
+.play-icon {
+    position: absolute; inset: 0; margin: auto; width: 56px; height: 56px;
+    display: grid; place-items: center; border-radius: 50%;
+    background: rgba(0, 0, 0, .65); color: #fff; font-size: 1.4rem;
+}
+.body { padding: 12px 16px 16px; }
+.body h2 { margin: 0 0 4px; font-size: 1.05rem; }
+.body small { color: var(--muted); }
+.empty { text-align: center; color: var(--muted); }
